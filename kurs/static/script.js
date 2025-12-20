@@ -88,5 +88,6 @@ async function deleteEvent(date, title) {
     }
 }
 
-// Load events when page loads
+// Load events when page loads https://timeweb.cloud/tutorials/react/telegram-web-app-kak-sozdat-mini-prilozhenie-v-telegram#shag-1--podgotovka-okrujeniya
+
 document.addEventListener('DOMContentLoaded', loadEvents);
